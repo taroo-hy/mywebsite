@@ -1,0 +1,97 @@
+<html>
+<head>
+    <title>ROY WEBSITE</title>
+    <style>
+        body {
+            background: linear-gradient(135deg, #4b4b4b, #1c1c1c);
+            font-family: Arial, sans-serif;
+            color: yellow;
+            margin: 0;
+            padding: 20px;
+        }
+        img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            border: 4px solid yellow;
+            display: block;
+            margin: 20px auto;
+            transition: border-color 0.3s ease;
+            cursor: pointer;
+        }
+        img:hover {
+            border-color: orange;
+        }
+        h1 {
+            text-align: center;
+            cursor: grab;
+        }
+        ul {
+            list-style-type: none;
+            padding: 0;
+            max-width: 400px;
+            margin: 0 auto;
+        }
+        ul li {
+            background: rgba(255, 255, 0, 0.2);
+            margin: 8px 0;
+            padding: 10px 15px;
+            border-radius: 8px;
+            font-size: 18px;
+            transition: background-color 0.3s ease;
+            cursor: default;
+        }
+        ul li:hover {
+            background-color: yellow;
+            color: black;
+            font-weight: bold;
+        }
+        p {
+            font-size: 20px;
+            text-align: center;
+        }
+        button.contact-btn {
+            display: block;
+            margin: 20px auto;
+            padding: 12px 25px;
+            font-size: 16px;
+            border: none;
+            background-color: yellow;
+            color: black;
+            border-radius: 25px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+        button.contact-btn:hover {
+            background-color: orange;
+        }
+        footer {
+            margin-top: 40px;
+            text-align: center;
+            font-size: 14px;
+            color: #ccc;
+        }
+    </style>
+</head>
+<body>
+    <h1 ondrag="alert('JANGAN DIGESER YA!')">Perkenalan Diri</h1>
+    <p>Halo, Selamat datang di websiteku</p>
+    <img src="Jungoo.jpg" onclick="alert('HAHH?')" alt="Foto Roy">
+    <h4 style="text-align:center;">Identitas :</h4>
+    <ul>
+        <li>Nama : Roy Ardiyantoro</li>
+        <li>Alamat : Pundong, Bantul</li>
+        <li>Hobi : Membaca</li>
+        <li>Tanggal Lahir : 02, Maret 2008</li>
+        <li>Email : royydiantara@email.com</li>
+    </ul>
+
+    <button class="contact-btn" onclick="window.location.href='mailto:roy.ardiyantoro@email.com'">
+        Hubungi Saya
+    </button>
+
+    <footer>
+        &copy; 2025 Roy Ardiyantoro
+    </footer>
+</body>
+</html>
